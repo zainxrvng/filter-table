@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Filter Search</title>
+    <link rel="stylesheet" href="./src/output.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body
+    class="min-h-screen bg-gradient-to-br from-emerald-950 via-teal-900 to-emerald-800 flex flex-col items-center font-sans px-4 py-12 text-white"
+  >
+    <div class="w-full max-w-2xl">
+      <h1
+        class="text-3xl sm:text-4xl text-center mb-10 tracking-wide font-extrabold bg-gradient-to-r from-lime-400 to-emerald-300 text-transparent bg-clip-text"
+      >
+        Search User Info
+      </h1>
+
+      <!-- Search Input -->
+      <div class="relative mb-8">
+        <input
+          type="text"
+          onkeyup="on()"
+          id="searchInput"
+          placeholder="Search..."
+          class="w-full bg-emerald-950/60 border border-emerald-700 text-white rounded-xl px-5 py-3 pr-12 focus:outline-none focus:ring-2 focus:ring-lime-400 focus:border-lime-400 transition-all duration-300 placeholder-emerald-400 shadow-lg shadow-emerald-900/40"
+        />
+      </div>
+
+      <!-- Table -->
+      <div
+        class="overflow-x-auto rounded-xl shadow-2xl border border-emerald-800 bg-emerald-950/40 backdrop-blur-sm"
+      >
+        <table
+          class="min-w-full text-sm text-left border-collapse rounded overflow-hidden"
+        >
+          <thead
+            class="bg-emerald-900 text-emerald-300 uppercase text-xs tracking-wider"
+          >
+            <tr>
+              <th class="px-6 py-3">Name</th>
+              <th class="px-6 py-3">Email</th>
+              <th class="px-6 py-3">Country</th>
+              <th class="px-6 py-3">Age</th>
+              <th class="px-6 py-3">Occupation</th>
+            </tr>
+          </thead>
+          <tbody
+            id="tableBody"
+            class="divide-y divide-emerald-800 text-emerald-100"
+          >
+            <tr class="hover:bg-emerald-800/40 transition-all duration-200">
+              <td class="px-6 py-4">Adele</td>
+              <td class="px-6 py-4">adele@example.com</td>
+              <td class="px-6 py-4">UK</td>
+              <td class="px-6 py-4">32</td>
+              <td class="px-6 py-4">Singer</td>
+            </tr>
+            <tr class="hover:bg-emerald-800/40 transition-all duration-200">
+              <td class="px-6 py-4">Agnes</td>
+              <td class="px-6 py-4">agnes@example.com</td>
+              <td class="px-6 py-4">Sweden</td>
+              <td class="px-6 py-4">29</td>
+              <td class="px-6 py-4">Engineer</td>
+            </tr>
+            <tr class="hover:bg-emerald-800/40 transition-all duration-200">
+              <td class="px-6 py-4">Billy</td>
+              <td class="px-6 py-4">billy@example.com</td>
+              <td class="px-6 py-4">USA</td>
+              <td class="px-6 py-4">24</td>
+              <td class="px-6 py-4">Designer</td>
+            </tr>
+            <tr class="hover:bg-emerald-800/40 transition-all duration-200">
+              <td class="px-6 py-4">Christina</td>
+              <td class="px-6 py-4">christina@example.com</td>
+              <td class="px-6 py-4">Canada</td>
+              <td class="px-6 py-4">36</td>
+              <td class="px-6 py-4">Developer</td>
+            </tr>
+            <tr class="hover:bg-emerald-800/40 transition-all duration-200">
+              <td class="px-6 py-4">Cindy</td>
+              <td class="px-6 py-4">cindy@example.com</td>
+              <td class="px-6 py-4">Germany</td>
+              <td class="px-6 py-4">28</td>
+              <td class="px-6 py-4">Doctor</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </body>
+</html>
